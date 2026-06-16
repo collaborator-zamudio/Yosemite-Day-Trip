@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yosemite Day Trip — July 18, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --forest:   #1A3C2E;
+    --pine:     #2D6A4F;
+    --sage:     #74B49B;
+    --mist:     #C8DDD5;
+    --stone:    #F2EDE6;
+    --granite:  #8C8070;
+    --charcoal: #2A2620;
+    --amber:    #C07A2A;
+    --amber-lt: #F5E6CF;
+    --red:      #A63228;
+    --red-lt:   #F5E0DE;
+    --white:    #FEFCF9;
+    --rule:     rgba(26,60,46,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--stone);
+    color: var(--charcoal);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--forest);
+    color: var(--white);
+    padding: 56px 40px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='260' viewBox='0 0 800 260'%3E%3Cpath d='M0 260 L0 160 Q50 110 100 140 Q150 170 200 120 Q250 70 300 100 Q350 130 400 80 Q450 30 500 60 Q550 90 600 50 Q650 10 700 40 Q750 70 800 30 L800 260 Z' fill='rgba(255,255,255,0.04)'/%3E%3Cpath d='M0 260 L0 200 Q80 150 160 180 Q240 210 320 160 Q400 110 480 145 Q560 180 640 130 Q720 80 800 110 L800 260 Z' fill='rgba(255,255,255,0.03)'/%3E%3C/svg%3E") no-repeat bottom center / cover;
+  }
+  .hero-inner { position: relative; max-width: 860px; margin: 0 auto; }
+  .hero-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 16px;
+    color: var(--white);
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--sage);
+  }
+  .hero-sub {
+    font-size: 15px;
+    color: rgba(255,255,255,0.7);
+    max-width: 540px;
+    margin-bottom: 32px;
+    line-height: 1.6;
+  }
+  .hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 640px;
+  }
+  .hero-stat {
+    flex: 1 1 120px;
+    padding: 16px 20px;
+    border-right: 1px solid rgba(255,255,255,0.12);
+  }
+  .hero-stat:last-child { border-right: none; }
+  .hero-stat-label {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 4px;
+  }
+  .hero-stat-value {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--white);
+    line-height: 1.2;
+  }
+  .hero-stat-note {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 2px;
+  }
+
+  /* ── NAV ── */
+  .nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--rule);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+  }
+  .nav a {
+    display: block;
+    padding: 14px 18px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--granite);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .nav a:hover { color: var(--forest); border-bottom-color: var(--pine); }
+
+  /* ── BLUF BANNER ── */
+  .bluf {
+    background: var(--pine);
+    color: var(--white);
+    padding: 20px 40px;
+  }
+  .bluf-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .bluf-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .bluf p {
+    font-size: 14px;
+    line-height: 1.65;
+    color: rgba(255,255,255,0.92);
+  }
+  .bluf strong { color: var(--white); font-weight: 600; }
+
+  /* ── MAIN LAYOUT ── */
+  .main { max-width: 860px; margin: 0 auto; padding: 40px 40px 80px; }
+
+  /* ── SECTION HEADERS ── */
+  .section { margin-bottom: 52px; }
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .section-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 13px;
+    color: var(--sage);
+    font-weight: 400;
+  }
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--forest);
+  }
+
+  /* ── TABLES ── */
+  .table-wrap { overflow-x: auto; border-radius: 8px; border: 1px solid var(--rule); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    background: var(--white);
+  }
+  thead tr { background: var(--forest); }
+  thead th {
+    padding: 11px 14px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--mist);
+    white-space: nowrap;
+  }
+  tbody tr { border-bottom: 1px solid var(--rule); }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background: #f7f3ed; }
+  tbody tr.eliminated { background: #faf8f8; }
+  tbody tr.eliminated td { color: #9e9590; }
+  td {
+    padding: 12px 14px;
+    vertical-align: top;
+    line-height: 1.55;
+    color: var(--charcoal);
+  }
+  td strong { font-weight: 600; color: var(--forest); }
+  td.time-col { font-weight: 600; color: var(--forest); white-space: nowrap; font-size: 13px; }
+
+  /* ── BADGES ── */
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 20px;
+    white-space: nowrap;
+    letter-spacing: 0.02em;
+  }
+  .badge-pass   { background: #D4EDE3; color: #1A5C3A; }
+  .badge-elim   { background: #F5E0DE; color: #7A2420; }
+  .badge-warn   { background: #F5E6CF; color: #7A4A10; }
+  .badge-action { background: var(--forest); color: var(--white); }
+  .badge-none   { background: #E8EDE8; color: #3A5A3A; }
+  .badge-cond   { background: #EDE8F5; color: #4A3A6A; }
+
+  /* ── FLAG ROW ── */
+  .flag-row {
+    background: #FDF4E3;
+    border: 1px solid #E8C97A;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    font-size: 13.5px;
+    line-height: 1.6;
+  }
+  .flag-row-icon { font-size: 18px; flex-shrink: 0; }
+  .flag-row strong { color: var(--amber); font-weight: 600; }
+
+  /* ── HIKE CARDS ── */
+  .hike-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-bottom: 24px; }
+  .hike-card {
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 18px;
+    position: relative;
+  }
+  .hike-card.priority { border-color: var(--pine); border-width: 2px; }
+  .hike-card-badge {
+    position: absolute;
+    top: -1px;
+    right: 14px;
+    font-size: 10px;
+    font-weight: 600;
+    background: var(--pine);
+    color: var(--white);
+    padding: 3px 10px;
+    border-radius: 0 0 6px 6px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .hike-card h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--forest);
+    margin-bottom: 8px;
+  }
+  .hike-meta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .hike-meta span {
+    font-size: 11px;
+    background: var(--stone);
+    color: var(--granite);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+  }
+  .hike-card p { font-size: 13px; color: #5a5550; line-height: 1.55; margin-bottom: 8px; }
+  .hike-card .hike-link {
+    font-size: 12px;
+    color: var(--pine);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .hike-card .hike-link:hover { text-decoration: underline; }
+  .hike-warn {
+    font-size: 12px;
+    background: var(--amber-lt);
+    color: #7A4A10;
+    padding: 6px 10px;
+    border-radius: 5px;
+    margin-top: 8px;
+    line-height: 1.4;
+  }
+
+  /* ── ITINERARY TIMELINE ── */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 6px;
+    bottom: 6px;
+    width: 2px;
+    background: var(--mist);
+  }
+  .timeline-item { position: relative; margin-bottom: 24px; }
+  .timeline-dot {
+    position: absolute;
+    left: -28px;
+    top: 5px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 2px solid var(--pine);
+    z-index: 1;
+  }
+  .timeline-dot.action { background: var(--pine); }
+  .timeline-card {
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .timeline-time {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--pine);
+    margin-bottom: 4px;
+  }
+  .timeline-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 17px;
+    color: var(--forest);
+    font-weight: 400;
+    margin-bottom: 6px;
+  }
+  .timeline-body { font-size: 13px; color: #5a5550; line-height: 1.6; }
+  .timeline-body strong { color: var(--charcoal); font-weight: 600; }
+  .timeline-action {
+    margin-top: 10px;
+    font-size: 12px;
+    background: var(--forest);
+    color: var(--white);
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-weight: 500;
+  }
+  .timeline-note {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #7a7060;
+    font-style: italic;
+  }
+
+  /* ── TIPS GRID ── */
+  .tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  .tip-card {
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .tip-card-icon { font-size: 22px; margin-bottom: 8px; }
+  .tip-card h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--forest);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .tip-card p { font-size: 13px; color: #5a5550; line-height: 1.55; }
+
+  /* ── ACTION CHECKLIST ── */
+  .checklist { background: var(--forest); border-radius: 12px; padding: 28px 32px; color: var(--white); }
+  .checklist h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: var(--white);
+  }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .check-item:last-child { border-bottom: none; }
+  .check-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 24px;
+    color: var(--sage);
+    line-height: 1;
+    flex-shrink: 0;
+    width: 28px;
+  }
+  .check-content { flex: 1; }
+  .check-title { font-size: 14px; font-weight: 600; color: var(--white); margin-bottom: 3px; }
+  .check-detail { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+  .check-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: var(--sage);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(116,180,155,0.4);
+  }
+  .check-link:hover { color: var(--mist); border-bottom-color: var(--mist); }
+  .check-deadline {
+    font-size: 11px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.12);
+    color: var(--mist);
+    padding: 3px 9px;
+    border-radius: 4px;
+    white-space: nowrap;
+    align-self: center;
+    flex-shrink: 0;
+  }
+  .check-deadline.urgent { background: var(--amber); color: var(--white); }
+
+  /* ── COST SUMMARY ── */
+  .cost-box {
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 32px;
+  }
+  .cost-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 14px;
+  }
+  .cost-row:last-child { border-bottom: none; }
+  .cost-row.total { font-weight: 600; font-size: 15px; color: var(--forest); }
+  .cost-label { color: var(--charcoal); }
+  .cost-amount { color: var(--forest); font-weight: 500; }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--charcoal);
+    color: rgba(255,255,255,0.45);
+    text-align: center;
+    padding: 24px 40px;
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  .footer a { color: rgba(255,255,255,0.6); }
+
+  /* ── UTILITIES ── */
+  .red-flag { color: var(--red); font-weight: 600; }
+  .source-link { font-size: 11px; color: var(--pine); text-decoration: none; }
+  .source-link:hover { text-decoration: underline; }
+
+  @media (max-width: 600px) {
+    .hero, .bluf, .main { padding-left: 20px; padding-right: 20px; }
+    .nav-inner { padding: 0 20px; }
+    .hero-stats { flex-direction: column; }
+    .hero-stat { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .hero-stat:last-child { border-bottom: none; }
+    .hike-cards, .tips-grid { grid-template-columns: 1fr; }
+    .checklist { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Trip Research Brief · Prepared for Shelby Zamudio</div>
+    <h1>Yosemite <em>Day Trip</em><br>July 18, 2026</h1>
+    <p class="hero-sub">One day in the valley with the family. Everything you need to know — entry, hikes, timing, and what to watch out for in peak summer.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-label">Departing from</div>
+        <div class="hero-stat-value">Lake Tulloch</div>
+        <div class="hero-stat-note">Calaveras County, CA</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">Drive time</div>
+        <div class="hero-stat-value">~1.5 hrs</div>
+        <div class="hero-stat-note">via Hwy 120</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">Group</div>
+        <div class="hero-stat-value">7 + 4</div>
+        <div class="hero-stat-note">adults + kids ages 5–8</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">Entry fee</div>
+        <div class="hero-stat-value">$70</div>
+        <div class="hero-stat-note">$35/car × 2 cars</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STICKY NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#entry">Entry</a>
+    <a href="#hikes">Hikes</a>
+    <a href="#itinerary">Itinerary</a>
+    <a href="#tips">Tips</a>
+    <a href="#action">Action Items</a>
+  </div>
+</nav>
+
+<!-- BLUF -->
+<div class="bluf">
+  <div class="bluf-inner">
+    <div class="bluf-icon">📌</div>
+    <p><strong>Bottom line:</strong> No reservation needed — just pay $35/car at the gate (credit/debit only; buy the digital pass at Recreation.gov in advance to skip the line). July 18 is a <strong>Friday</strong>, which means lighter crowds than the weekend and the Mist Trail is fully open (it closes Mon–Thu for repairs). <strong>Leave Lake Tulloch by 5:30 AM</strong> — valley parking fills by 8–9 AM in peak summer. Yosemite Falls will likely be dry in mid-July; Bridalveil Fall and the Vernal Fall Footbridge are the right waterfall targets.</p>
+  </div>
+</div>
+
+<div class="main">
+
+  <!-- SECTION 1: ENTRY & LOGISTICS -->
+  <div class="section" id="entry">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <span class="section-title">Entry &amp; Logistics</span>
+    </div>
+
+    <div class="flag-row">
+      <div class="flag-row-icon">⚠️</div>
+      <div><strong>2026 Crowd Warning:</strong> Yosemite dropped its timed-entry reservation system this year. Visitation is up 45% vs. 2025. Weekends have seen 90-minute entrance lines and parking lots full by 8 AM. Friday July 18 is meaningfully better than a weekend — but early arrival is non-negotiable for a group this size.</div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:18%">Item</th>
+            <th style="width:34%">Detail</th>
+            <th style="width:12%">Cost</th>
+            <th style="width:20%">Action</th>
+            <th style="width:16%">Source</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Reservation</strong></td>
+            <td>Not required in 2026. NPS eliminated the timed-entry system. Drive in anytime, first-come basis.</td>
+            <td>$0</td>
+            <td><span class="badge badge-none">None needed</span></td>
+            <td><a class="source-link" href="https://www.nps.gov/yose/planyourvisit/reservations.htm" target="_blank">NPS.gov ↗</a></td>
+          </tr>
+          <tr>
+            <td><strong>Entrance fee (digital pass)</strong></td>
+            <td>$35/vehicle, valid 7 days. No cash at gate. Buy digital pass in advance at Recreation.gov — show on phone or print. Skips the payment booth entirely.</td>
+            <td><strong>$70 total</strong><br><span style="font-size:12px;color:#888">$35 × 2 cars</span></td>
+            <td><span class="badge badge-action">⚑ Buy now</span></td>
+            <td><a class="source-link" href="https://www.recreation.gov/sitepass/74296" target="_blank">Recreation.gov ↗</a></td>
+          </tr>
+          <tr>
+            <td><strong>Best entrance</strong></td>
+            <td>Big Oak Flat (Hwy 120 West) — direct route from Lake Tulloch, feeds straight into Yosemite Valley. Do not take Hwy 41 south entrance; it's longer from Tulloch.</td>
+            <td>—</td>
+            <td><span class="badge badge-none">Route naturally</span></td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><strong>Depart time</strong></td>
+            <td>Leave Lake Tulloch by 5:30 AM. Arrive in Yosemite Valley by 7:00–7:30 AM — before parking fills.</td>
+            <td>—</td>
+            <td><span class="badge badge-action">⚑ 5:30 AM departure</span></td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><strong>Parking strategy</strong></td>
+            <td>Park both cars at Yosemite Valley Lodge / Cook's Meadow. Do not move them all day — use the free Valley Shuttle exclusively. Shuttle stop #6 = Yosemite Falls. Stop #16 = Mist Trail. Stop #17 = Mirror Lake.</td>
+            <td>Shuttle free</td>
+            <td><span class="badge badge-none">Park once, ride free</span></td>
+            <td><a class="source-link" href="https://www.nps.gov/yose/planyourvisit/valleyshuttle.htm" target="_blank">NPS Shuttle Map ↗</a></td>
+          </tr>
+          <tr>
+            <td><strong>Traffic alerts</strong></td>
+            <td>Text YNPTRAFFIC to 333111 for real-time NPS parking and traffic updates. Subscribe before July 18.</td>
+            <td>Free</td>
+            <td><span class="badge badge-action">⚑ Text now</span></td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><strong>Payment at gate</strong></td>
+            <td>No cash accepted at entrance stations. Credit/debit or pre-purchased digital pass only.</td>
+            <td>—</td>
+            <td><span class="badge badge-none">Confirm card in wallet</span></td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- SECTION 2: HIKES -->
+  <div class="section" id="hikes">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <span class="section-title">Family Hike Options</span>
+    </div>
+
+    <p style="font-size:14px; color:#666; margin-bottom:20px;">All trails vetted against AllTrails, NPS.gov, and the Yosemite Conservancy. Eliminated options shown separately below.</p>
+
+    <div class="flag-row">
+      <div class="flag-row-icon">🔧</div>
+      <div><strong>2026 Mist Trail Closure — Key Detail:</strong> The upper Mist Trail (above Vernal Fall Footbridge) is closed Mon–Thu, 7 AM–3:30 PM for trail repairs. <strong>Friday July 18 = fully open all day.</strong> This is a real advantage of your Friday date. Had this been Thursday July 17, the most memorable waterfall hike would have been unavailable during prime morning hours.</div>
+    </div>
+
+    <div class="hike-cards">
+
+      <div class="hike-card priority">
+        <div class="hike-card-badge">Priority Stop #1</div>
+        <h3>Bridalveil Fall</h3>
+        <div class="hike-meta">
+          <span>Easy</span>
+          <span>0.5 mi RT</span>
+          <span>80 ft gain</span>
+          <span>~20 min</span>
+        </div>
+        <p>Fully paved. Hit it on arrival at 7 AM — it's the first stop on the left entering the valley. Year-round flow guaranteed. Kids love the mist and spray. In and out before the parking lot fills.</p>
+        <div class="hike-warn">⚠ No shuttle service here — must drive directly to Bridalveil trailhead parking. Small lot, fills fast. Arrive before 8 AM.</div>
+        <div style="margin-top:10px; display:flex; gap:8px; align-items:center;">
+          <span class="badge badge-pass">✓ Recommended</span>
+          <a class="hike-link" href="https://home.nps.gov/yose/planyourvisit/bridalveilfalltrail.htm" target="_blank">NPS trail info ↗</a>
+        </div>
+      </div>
+
+      <div class="hike-card priority">
+        <div class="hike-card-badge">Priority Stop #2</div>
+        <h3>Mist Trail to Vernal Fall Footbridge</h3>
+        <div class="hike-meta">
+          <span>Easy–Mod</span>
+          <span>1.6 mi RT</span>
+          <span>~400 ft gain</span>
+          <span>45–90 min</span>
+        </div>
+        <p>Paved first mile, mostly uphill but very doable for active 5–8 year olds. Vernal Fall flows strongly in July. First views at the footbridge (0.8 mi). Water fountain and restrooms at footbridge.</p>
+        <p style="margin-top:6px; font-size:12px; color: #7A2420; font-weight:600;">Turn around at the footbridge. Do not continue up the granite staircase — steep drops, hazardous for young children.</p>
+        <div style="margin-top:10px; display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+          <span class="badge badge-pass">✓ Recommended</span>
+          <a class="hike-link" href="https://home.nps.gov/yose/planyourvisit/vernalnevadatrail.htm" target="_blank">NPS trail info ↗</a>
+        </div>
+      </div>
+
+      <div class="hike-card">
+        <h3>Lower Yosemite Fall Trail</h3>
+        <div class="hike-meta">
+          <span>Easy</span>
+          <span>1.0 mi loop</span>
+          <span>~50 ft gain</span>
+          <span>25–30 min</span>
+        </div>
+        <p>Paved loop. Stroller-accessible. Shuttle stop #6. Impressive views of both Upper and Lower Yosemite Falls plus Half Dome views.</p>
+        <div class="hike-warn">⚠ Yosemite Falls likely dry or a trickle by mid-July. Trail and views remain beautiful even without water — just set expectations with kids before arrival.</div>
+        <div style="margin-top:10px; display:flex; gap:8px; align-items:center;">
+          <span class="badge badge-pass">✓ Recommended</span>
+          <a class="hike-link" href="https://www.alltrails.com/trail/us/california/lower-yosemite-falls-trail" target="_blank">AllTrails ↗</a>
+        </div>
+      </div>
+
+      <div class="hike-card">
+        <h3>Mirror Lake Trail (short)</h3>
+        <div class="hike-meta">
+          <span>Easy</span>
+          <span>2.0 mi RT</span>
+          <span>Minimal gain</span>
+          <span>~1 hr</span>
+        </div>
+        <p>Flat paved path to lake. Shuttle to stop #17. Iconic Half Dome reflections. Great for a splash/wade if water allows. Stroller-friendly.</p>
+        <div class="hike-warn">⚠ Mirror Lake can be partially dry or a sandy meadow by mid-July. Still a pleasant walk with Half Dome views — add only if time and energy allow.</div>
+        <div style="margin-top:10px;">
+          <span class="badge badge-cond">Conditional — if time allows</span>
+        </div>
+      </div>
+
+    </div>
+
+    <p style="font-size:13px; font-weight:600; color: var(--granite); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:12px; margin-top:8px;">Researched &amp; Eliminated</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Trail</th>
+            <th>Distance</th>
+            <th>Why Eliminated</th>
+            <th>Verdict</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="eliminated">
+            <td><strong>Upper Yosemite Falls Trail</strong></td>
+            <td>6.7 mi RT · 3,238 ft gain</td>
+            <td>Unsuitable for children ages 5–8. Full exposure, no shade, 5.5–6 hour commitment.</td>
+            <td><span class="badge badge-elim">✗ Eliminated</span></td>
+          </tr>
+          <tr class="eliminated">
+            <td><strong>Full Mist Trail to top of Vernal Fall</strong></td>
+            <td>3.0 mi RT · 1,000 ft gain</td>
+            <td>600+ steep granite steps with significant drop-offs and constant spray. Safe for older kids (10+) with experience. Not appropriate with 5-year-olds in group.</td>
+            <td><span class="badge badge-elim">✗ Eliminated</span></td>
+          </tr>
+          <tr class="eliminated">
+            <td><strong>Half Dome via cables</strong></td>
+            <td>14–16 mi RT</td>
+            <td>Requires lottery permit (~1% odds in July). 16-mile round trip. Not suitable for children ages 5–8 under any circumstances.</td>
+            <td><span class="badge badge-elim">✗ Eliminated</span></td>
+          </tr>
+          <tr class="eliminated">
+            <td><strong>Nevada Fall (full Mist Trail loop)</strong></td>
+            <td>6–8 mi RT · 2,000 ft gain</td>
+            <td>2,000 ft elevation gain, 5–6 hour commitment. Children 5–8 cannot complete this safely in summer heat.</td>
+            <td><span class="badge badge-elim">✗ Eliminated</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- SECTION 3: ITINERARY -->
+  <div class="section" id="itinerary">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <span class="section-title">Day Itinerary — Friday, July 18</span>
+    </div>
+
+    <!-- TRAM CALLOUT -->
+    <div style="background: var(--stone); border: 1px solid var(--rule); border-left: 3px solid var(--pine); border-radius: 8px; padding: 16px 20px; margin-bottom: 24px;">
+      <p style="font-size:13px; line-height:1.6;"><strong style="color:var(--forest);">🚃 Optional: Valley Floor Tram Tour</strong> — A 2-hour open-air tram covering all major landmarks (El Capitan, Half Dome, Yosemite Falls, Bridalveil, Tunnel View). Led by a park ranger. Kids sit down, adults rest their legs. Highly recommended for a group this size — eliminates the need to coordinate 11 people onto shuttles midday. <strong>Book in advance as July seats fill fast.</strong><br>
+      <span style="font-size:12px; color:#666;">Adults (13+): $41 · Children (2–12): $28 · Under 2 on lap: Free</span> <span style="font-size:12px;">·</span>
+      <a href="https://www.travelyosemite.com/things-to-do/guided-bus-tours" target="_blank" style="font-size:12px; color:var(--pine); font-weight:600;">Book at travelyosemite.com ↗</a> or call <strong>888-413-8869</strong></p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot action"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">5:30 AM</div>
+          <div class="timeline-title">Depart Lake Tulloch</div>
+          <div class="timeline-body">Drive Hwy 120 west to Big Oak Flat entrance. ~1.5 hr drive. Pack breakfast and snacks in the car the night before — no food stops en route.</div>
+          <div class="timeline-action">⚑ Pack food night before · Pre-purchase digital passes</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot action"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">7:00–7:30 AM</div>
+          <div class="timeline-title">Enter park → First stop: Bridalveil Fall</div>
+          <div class="timeline-body">Show digital pass at gate. Drive directly to Bridalveil Fall trailhead — it's the first stop on the left entering the valley. Hit it before 8 AM while the parking lot is still accessible. <strong>No shuttle here — must drive directly.</strong></div>
+          <div class="timeline-note">0.5 mi paved RT · 20 min · year-round flow guaranteed</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot action"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">8:15–8:45 AM</div>
+          <div class="timeline-title">Drive to valley core — park for the day</div>
+          <div class="timeline-body">Drive 5 min east to Yosemite Valley Lodge / Cook's Meadow parking. Park both cars. <strong>You will not move them again</strong> — use the free Valley Shuttle for everything from here on.</div>
+          <div class="timeline-action">⚑ Parked by 8:30 AM — lots fill quickly after this</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">9:00–11:00 AM</div>
+          <div class="timeline-title">Mist Trail to Vernal Fall Footbridge</div>
+          <div class="timeline-body">Take free shuttle to Stop #16 (Happy Isles). 1.6 mi RT, ~400 ft gain, 45–90 min at kids' pace. Paved trail. Water fountain and restrooms at footbridge. <strong>Turn around at the footbridge</strong> — do not take kids up the granite staircase. Open all day on Fridays.</div>
+          <div class="timeline-note">Sunscreen, trail snacks, water bottles. Start no later than 9 AM to beat the heat.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">11:00 AM–1:00 PM</div>
+          <div class="timeline-title">Valley Floor Tram Tour + Lunch</div>
+          <div class="timeline-body">Board the 11 AM tram at Yosemite Valley Lodge (or 10 AM if energy is high). 2-hour open-air tour covering all major landmarks. Follow with lunch at Degnan's Kitchen (pizza, sandwiches), Village Grill (burgers), or a packed picnic at Sentinel Bridge meadow with Half Dome views.</div>
+          <div class="timeline-action">⚑ Book tram ahead: travelyosemite.com or 888-413-8869</div>
+          <div class="timeline-note">Cost: $41/adult · $28/child · Group total ~$399 for 7 adults + 4 kids</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">1:30–2:30 PM</div>
+          <div class="timeline-title">Lower Yosemite Fall Trail (optional)</div>
+          <div class="timeline-body">If energy allows: take shuttle to Stop #6. Easy 1.0 mi paved loop, 25 min. Note: Yosemite Falls may be dry in mid-July — frame it as a scenic valley walk rather than a waterfall stop. Mirror Lake (Stop #17) is an alternative if kids want to splash around.</div>
+          <div class="timeline-note">Decision point: if any child is flagging, skip this and head back to the cars. The day is already a success at this point.</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot action"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">3:00–3:30 PM</div>
+          <div class="timeline-title">Depart valley — beat the traffic</div>
+          <div class="timeline-body">Leave no later than 3:30 PM. Entrance road congestion builds significantly after 3 PM in July with delays of 30–60 min. Take Big Oak Flat exit back to Hwy 120.</div>
+          <div class="timeline-action">⚑ Do not linger — exit while roads are clear</div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-time">4:30–5:00 PM</div>
+          <div class="timeline-title">Back at Lake Tulloch</div>
+          <div class="timeline-body">~1.5 hr drive back on Hwy 120. Kids will likely sleep in the car.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SECTION 4: TIPS -->
+  <div class="section" id="tips">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <span class="section-title">Tips for a Large Group with Young Kids</span>
+    </div>
+    <div class="tips-grid">
+      <div class="tip-card">
+        <div class="tip-card-icon">🕐</div>
+        <h4>Arrive early — no exceptions</h4>
+        <p>Parking fills by 8–9 AM on summer Fridays in 2026. With no reservation system, there's no guaranteed slot. The 5:30 AM departure is the single most important variable of the day.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🌊</div>
+        <h4>Waterfall expectations</h4>
+        <p>Yosemite Falls is likely dry or a trickle by mid-July — tell the kids before arrival. Bridalveil Fall and Vernal Fall flow year-round but are reduced. Don't build the trip around Yosemite Falls specifically.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🌡️</div>
+        <h4>July heat in the valley</h4>
+        <p>Yosemite Valley averages highs of 87°F in July. Plan all hiking before 11 AM. Use shade and the shuttle for midday movement. Bring 1 liter of water per person minimum for hikes.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🎒</div>
+        <h4>Pack your own food</h4>
+        <p>Park food is limited, expensive ($15+ for basic meals), and lines run 30–45 min in July. Pack a cooler per car with lunch, snacks, and drinks. Hungry kids derail days fast.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">👟</div>
+        <h4>Closed-toe shoes required</h4>
+        <p>Closed-toe shoes with grip for all kids and adults on the Mist Trail. Sandals are not appropriate — wet granite near waterfalls is a real hazard. Bring light jackets for the early-morning mist at Bridalveil.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🚌</div>
+        <h4>Park once, shuttle everywhere</h4>
+        <p>Once parked at Yosemite Valley Lodge area, use the free Valley Shuttle for all movement. Avoids re-parking, keeps the group together, and is faster than driving in peak traffic.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🐻</div>
+        <h4>Bear safety</h4>
+        <p>Store all food in car trunks — not back seats where visible. NPS actively tows cars with unsecured food in 2026. All coolers in trunks when not in use. Fine up to $5,000.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🚽</div>
+        <h4>Bathroom planning</h4>
+        <p>Bathrooms at Bridalveil parking, Yosemite Village, Valley Lodge, and Vernal Fall Footbridge. Rule for the group: every kid uses the bathroom before each hike, regardless of stated need.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🌫️</div>
+        <h4>Check air quality July 17</h4>
+        <p>July–September is California wildfire season. Check airnow.gov before departure. AQI 150+ means reconsider extended outdoor hiking for children. Also check <a href="https://www.nps.gov/yose/planyourvisit/conditions.htm" target="_blank" style="color:var(--pine);">NPS current conditions ↗</a> for any trail advisories.</p>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-icon">🚗</div>
+        <h4>Two-car coordination</h4>
+        <p>Both cars enter together. Agree on a single meeting point (Yosemite Valley Lodge — well-marked, bathrooms, food) before entry in case cars are separated at the gate or in traffic.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- COST SUMMARY -->
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <span class="section-title">Estimated Day Cost</span>
+    </div>
+    <div class="cost-box">
+      <div class="cost-row">
+        <span class="cost-label">Park entrance — 2 vehicles ($35 × 2)</span>
+        <span class="cost-amount">$70</span>
+      </div>
+      <div class="cost-row">
+        <span class="cost-label">Valley Floor Tram — 7 adults @ $41</span>
+        <span class="cost-amount">$287</span>
+      </div>
+      <div class="cost-row">
+        <span class="cost-label">Valley Floor Tram — 4 children @ $28</span>
+        <span class="cost-amount">$112</span>
+      </div>
+      <div class="cost-row">
+        <span class="cost-label">All hikes (Lower Yosemite Fall, Bridalveil, Mist Trail to footbridge)</span>
+        <span class="cost-amount">$0</span>
+      </div>
+      <div class="cost-row">
+        <span class="cost-label">Free Valley Shuttle (all day, all stops)</span>
+        <span class="cost-amount">$0</span>
+      </div>
+      <div class="cost-row total">
+        <span class="cost-label">Estimated total (excl. food)</span>
+        <span class="cost-amount">~$469</span>
+      </div>
+    </div>
+    <p style="font-size:12px; color:#888; margin-top:-20px; margin-bottom:0;">Tram pricing confirmed from travelyosemite.com June 2026. Food and incidentals not included. Tram is optional — without it, total is $70.</p>
+  </div>
+
+  <!-- SECTION 5: ACTION ITEMS -->
+  <div class="section" id="action">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <span class="section-title">Action Items</span>
+    </div>
+    <div class="checklist">
+      <h3>Before July 18 — in order of priority</h3>
+
+      <div class="check-item">
+        <div class="check-num">1</div>
+        <div class="check-content">
+          <div class="check-title">Book Valley Floor Tram — 11 seats</div>
+          <div class="check-detail">Call 888-413-8869 or book online. Request 10 AM or 11 AM departure on Friday July 18. Get a confirmation number. July fills fast — do this first.</div>
+          <a class="check-link" href="https://www.travelyosemite.com/things-to-do/guided-bus-tours" target="_blank">travelyosemite.com ↗</a>
+        </div>
+        <div class="check-deadline urgent">Do now</div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">2</div>
+        <div class="check-content">
+          <div class="check-title">Purchase 2 digital park passes</div>
+          <div class="check-detail">$35 each × 2 cars = $70 total. Buy at Recreation.gov. Download to phone or Apple/Google Wallet. No inventory limit — available up to 2 days before.</div>
+          <a class="check-link" href="https://www.recreation.gov/sitepass/74296" target="_blank">recreation.gov ↗</a>
+        </div>
+        <div class="check-deadline">Before July 16</div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">3</div>
+        <div class="check-content">
+          <div class="check-title">Subscribe to NPS traffic alerts</div>
+          <div class="check-detail">Text YNPTRAFFIC to 333111. Get real-time parking and traffic updates on July 18 morning.</div>
+        </div>
+        <div class="check-deadline">Before July 17</div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">4</div>
+        <div class="check-content">
+          <div class="check-title">Check NPS current conditions + air quality</div>
+          <div class="check-detail">Review trail closures and any advisories on July 17. Check airnow.gov morning of July 18. AQI 150+ = reconsider hikes with kids.</div>
+          <a class="check-link" href="https://www.nps.gov/yose/planyourvisit/conditions.htm" target="_blank">NPS conditions page ↗</a>
+        </div>
+        <div class="check-deadline">July 17–18</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>Research prepared for Shelby Zamudio · Yosemite Day Trip, July 18, 2026</p>
+  <p>Sources: NPS.gov · AllTrails.com · Yosemite Conservancy · travelyosemite.com · OutsideOnline.com · Verified June 2026</p>
+  <p style="margin-top:6px;">Tram pricing confirmed live from travelyosemite.com. All hike distances and difficulties sourced from NPS.gov and AllTrails. Confirm bookings before sharing with group.</p>
+</div>
+
+</body>
+</html>
